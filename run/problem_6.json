@@ -1,0 +1,20 @@
+
+{
+
+"name"                         : "rectangle",
+"em_problem_type"              : "TMz"      ,
+"freq"                         : 3e6        ,
+"ratio"                        : 0.5        ,
+"physical_grpup_1d_tag_1"      : 11         ,
+"physical_grpup_1d_tag_1_value": 0          ,
+"physical_grpup_1d_tag_2"      : 12         ,
+"physical_grpup_1d_tag_2_value": 0          ,
+"physical_grpup_1d_tag_3"      : 13         ,
+"physical_grpup_1d_tag_3_value": 0          ,
+"physical_grpup_1d_tag_4"      : 14         ,
+"physical_grpup_1d_tag_4_value": 1          ,
+"physical_grpup_2d_tag_1"      : 21         ,
+"physical_grpup_2d_tag_1_value": [1,1]   
+
+}
+

@@ -1,0 +1,19 @@
+
+{
+
+"name"                         : "stripline",
+"em_problem_type"              : "Estatic"  ,
+"freq"                         : 0          ,
+"strip_center_x"               : 0.5        ,
+"strip_center_y"               : 0.5        ,
+"strip_w"                      : 0.25       ,
+"strip_t"                      : 0.125      ,
+"physical_grpup_1d_tag_1"      : 11         ,
+"physical_grpup_1d_tag_1_value": 0          ,
+"physical_grpup_1d_tag_2"      : 12         ,
+"physical_grpup_1d_tag_2_value": 1          ,
+"physical_grpup_2d_tag_1"      : 21         ,
+"physical_grpup_2d_tag_1_value": [1,1]   
+
+}
+

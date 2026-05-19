@@ -1,0 +1,13 @@
+
+{
+
+"name"                         : "circle",
+"em_problem_type"              : "TMz"   ,
+"freq"                         : 3e6     ,
+"physical_grpup_1d_tag_1"      : 11      ,
+"physical_grpup_1d_tag_1_value": 0       ,
+"physical_grpup_2d_tag_1"      : 21      ,
+"physical_grpup_2d_tag_1_value": [1,1]   
+
+}
+
